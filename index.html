@@ -1,36 +1,13 @@
+
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ABIK OFKAZA - القرآن الكريم</title>
-<style>
-body{font-family:Arial;text-align:center;background:#0f2e23;color:white;margin:0;padding:20px}
-h1{color:#d4af37}
-.surah{background:white;color:#222;margin:10px auto;padding:15px;border-radius:12px;max-width:400px;cursor:pointer;font-size:20px}
-audio{width:100%;max-width:400px;margin:20px 0}
-</style>
-</head>
-<body>
-<h1>📖 القرآن الكريم</h1>
-<p>ABIK OFKAZA</p>
-<audio id="player" controls></audio>
-<div id="list"></div>
-<script>
-const names=["الفاتحة","البقرة","آل عمران","النساء","المائدة","الأنعام","الأعراف","الأنفال","التوبة","يونس","هود","يوسف","الرعد","إبراهيم","الحجر","النحل","الإسراء","الكهف","مريم","طه","الأنبياء","الحج","المؤمنون","النور","الفرقان","الشعراء","النمل","القصص","العنكبوت","الروم","لقمان","السجدة","الأحزاب","سبأ","فاطر","يس","الصافات","ص","الزمر","غافر","فصلت","الشورى","الزخرف","الدخان","الجاثية","الأحقاف","محمد","الفتح","الحجرات","ق","الذاريات","الطور","النجم","القمر","الرحمن","الواقعة","الحديد","المجادلة","الحشر","الممتحنة","الصف","الجمعة","المنافقون","التغابن","الطلاق","التحريم","الملك","القلم","الحاقة","المعارج","نوح","الجن","المزمل","المدثر","القيامة","الإنسان","المرسلات","النبأ","النازعات","عبس","التكوير","الانفطار","المطففين","الانشقاق","البروج","الطارق","الأعلى","الغاشية","الفجر","البلد","الشمس","الليل","الضحى","الشرح","التين","العلق","القدر","البينة","الزلزلة","العاديات","القارعة","التكاثر","العصر","الهمزة","الفيل","قريش","الماعون","الكوثر","الكافرون","النصر","المسد","الإخلاص","الفلق","الناس"];
-const list=document.getElementById("list");
-const player=document.getElementById("player");
-names.forEach((name,i)=>{
-  const div=document.createElement("div");
-  div.className="surah";
-  div.textContent=(i+1)+" - سورة "+name;
-  div.onclick=()=>{
-    player.src="https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/"+(i+1)+".mp3";
-    player.play();
-    window.scrollTo({top:0,behavior:"smooth"});
-  };
-  list.appendChild(div);
-});
-</script>
-</body>
-</html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" contecontentnt="width=device-width,initial-scale=1"><title>ABIK OFKAZA - قرآن قراءة وكتاب</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Amiri,system-ui}body{background:#fdf6e7;display:flex;justify-content:center}.app{width:100%;max-width:420px;background:#fffaf0;min-height:100dvh;padding-bottom:110px}.header{background:linear-gradient(90deg,#14532d,#16a34a,#ea580c);color:#fff;padding:14px;text-align:center;border-radius:0 0 20px 20px}.tabs{display:flex;gap:6px;padding:8px;overflow-x:auto}.tab{flex:1;min-width:60px;padding:9px 5px;border-radius:20px;border:2px solid #14532d;background:#fff;font-weight:900;font-size:11px;cursor:pointer;text-align:center}.tab.active{background:#14532d;color:#fff}.card{background:#f0fdf4;margin:8px;border-radius:18px;padding:10px;border:2px solid #bbf7d0}.search{width:100%;padding:10px 14px;border-radius:20px;border:2px solid #14532d;font-size:13px;margin:6px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:8px;max-height:50vh;overflow:auto}.surah{padding:11px 4px;border-radius:12px;background:#16a34a;color:#fff;text-align:center;font-weight:900;font-size:12px;cursor:pointer}.surah.active{background:#ea580c;transform:scale(1.05)}
+/* كتاب القراءة */
+.reader{position:fixed;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:420px;height:100dvh;background:#fffef7;z-index:100;display:none;flex-direction:column}
+.reader.on{display:flex}
+.readerHeader{background:#14532d;color:#fff;padding:12px;display:flex;justify-content:space-between;align-items:center}
+.bookPage{flex:1;overflow:auto;padding:16px;background:linear-gradient(#fffef7,#fefce8);line-height:2.2;font-size:19px;text-align:justify;direction:rtl;border:8px solid #f5e6c8;margin:8px;border-radius:8px;box-shadow:inset 0 0 30px #0001}
+.bookPage span.ayah{cursor:pointer;padding:2px 4px;border-radius:6px}
+.bookPage span.ayah:hover{background:#fef08a}
+.bookPage span.ayah.active{background:#facc15;color:#111;font-weight:900}
+.ayahNum{display:inline-block;background:#14532d;color:#fff;width:22px;height:22px;border-radius:50%;text-align:center;font-size:11px;line-height:22px;margin:0 4px}
