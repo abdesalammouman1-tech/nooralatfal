@@ -2,36 +2,35 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>نور الأطفال</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABIK OFKAZA - القرآن الكريم</title>
 <style>
-body{font-family:Arial;background:#fff7e6;text-align:center;padding:20px}
-h1{color:#ff6b9d}
-.card{background:#fff;[13/12 à 13:59] Meta AI: آه، نمسحو كلشي القديم 😊
-
-غير الكود اللي في هاد الملف، ماشي شي حاجة أخرى.
-
-ورك مطوّل وسط الدائرة الحمرا وصيفط تصويرة.
-[13/12 à 13:59] abde Salm: Molah ila katkhrba9
-[13/12 à 13:59] Meta AI: Smah liya, rani ghir kan3awd nafs lhaja 😊
-
-Goli b dabt: bghiti nmsaho lkod l9dim kamel, yak?-radius:20px;padding:20px;margin:15px auto;max-width:500px}
-a{display:block;color:#fff;font-size:22px;font-weight:bold;text-decoration:none;padding:16px;border-radius:50px;margin:12px auto;max-width:400px}
-.song{background:#ff6b9d}
-.btn{background:#25D366}
+body{font-family:Arial;text-align:center;background:#0f2e23;color:white;margin:0;padding:20px}
+h1{color:#d4af37}
+.surah{background:white;color:#222;margin:10px auto;padding:15px;border-radius:12px;max-width:400px;cursor:pointer;font-size:20px}
+audio{width:100%;max-width:400px;margin:20px 0}
 </style>
 </head>
 <body>
-<h1>🌸 نور الأطفال 🌸</h1>
-<p>مرحبا بكم في روض نور الأطفال</p>
-<div class="card"><h2>🎨 الرسم</h2><p>نتعلم الألوان ونرسم معا</p></div>
-<div class="card">
-<h2>🎵 الأغاني</h2>
-<a class="song" target="_blank" href="https://www.youtube.com/results?search_query=arabic+alphabet+song+kids">🔤 أغنية الحروف</a>
-<a class="song" target="_blank" href="https://www.youtube.com/results?search_query=arabic+numbers+song+kids">🔢 أغنية الأرقام</a>
-<a class="song" target="_blank" href="https://www.youtube.com/watch?v=4cgpzfGzmBU">🌈 أغنية الألوان</a>
-</div><p style="font-size:20px; font-weight:bold;
-<div class="card"><h2>🔤 الحروف</h2><p>نتعلم الحروف والأرقام</p></div>
-<a class="btn" href="https://wa.me/212631728427">💬 تواصلوا معنا في واتساب</a>
+<h1>📖 القرآن الكريم</h1>
+<p>ABIK OFKAZA</p>
+<audio id="player" controls></audio>
+<div id="list"></div>
+<script>
+const names=["الفاتحة","البقرة","آل عمران","النساء","المائدة","الأنعام","الأعراف","الأنفال","التوبة","يونس","هود","يوسف","الرعد","إبراهيم","الحجر","النحل","الإسراء","الكهف","مريم","طه","الأنبياء","الحج","المؤمنون","النور","الفرقان","الشعراء","النمل","القصص","العنكبوت","الروم","لقمان","السجدة","الأحزاب","سبأ","فاطر","يس","الصافات","ص","الزمر","غافر","فصلت","الشورى","الزخرف","الدخان","الجاثية","الأحقاف","محمد","الفتح","الحجرات","ق","الذاريات","الطور","النجم","القمر","الرحمن","الواقعة","الحديد","المجادلة","الحشر","الممتحنة","الصف","الجمعة","المنافقون","التغابن","الطلاق","التحريم","الملك","القلم","الحاقة","المعارج","نوح","الجن","المزمل","المدثر","القيامة","الإنسان","المرسلات","النبأ","النازعات","عبس","التكوير","الانفطار","المطففين","الانشقاق","البروج","الطارق","الأعلى","الغاشية","الفجر","البلد","الشمس","الليل","الضحى","الشرح","التين","العلق","القدر","البينة","الزلزلة","العاديات","القارعة","التكاثر","العصر","الهمزة","الفيل","قريش","الماعون","الكوثر","الكافرون","النصر","المسد","الإخلاص","الفلق","الناس"];
+const list=document.getElementById("list");
+const player=document.getElementById("player");
+names.forEach((name,i)=>{
+  const div=document.createElement("div");
+  div.className="surah";
+  div.textContent=(i+1)+" - سورة "+name;
+  div.onclick=()=>{
+    player.src="https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/"+(i+1)+".mp3";
+    player.play();
+    window.scrollTo({top:0,behavior:"smooth"});
+  };
+  list.appendChild(div);
+});
+</script>
 </body>
 </html>
